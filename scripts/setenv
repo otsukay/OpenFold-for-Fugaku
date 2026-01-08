@@ -13,15 +13,15 @@
 # limitations under the License.
 
 module purge
-module load lang/tcsds-1.2.38
+module load lang/tcsds-1.2.42
 
 ############################################################
 # Please set PREFIX, OPENFOLDDIR, DATADIR, PJSUB_OPT
 
-export PREFIX=
-export OPENFOLDDIR=
-export DATADIR=
-export PJSUB_OPT=
+export PREFIX=/vol0004/apps/oss/OpenFold-for-Fugaku/v1.0
+export OPENFOLDDIR=/home/rccs-sdt/a01036/data/OpenFold-for-Fugaku/20251229/OpenFold-for-Fugaku
+export DATADIR=/vol0004/apps/oss/OpenFold-for-Fugaku/DATADIR-v1.0/
+export PJSUB_OPT='-x PJM_LLIO_GFSCACHE=/vol0004:/vol0003'
 
 # "fugaku": The Supercomuter Fugaku
 # "psb": A generic supercomuter that uses the PBS job scheduler
